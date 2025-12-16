@@ -35,6 +35,7 @@ include_once('templates/header.php');
     <div class="card-body">
       <form method="post" action="">
         <input type="hidden" name="id_tamu" value="<?= $data['id_tamu'] ?>">
+        <input type="hidden" name="gambarLama" value="<?= $data['gambar']; ?>">
 
         <div class="form-group row">
           <label class="col-sm-3 col-form-label">Nama Tamu</label>
@@ -68,6 +69,13 @@ include_once('templates/header.php');
           <label class="col-sm-3 col-form-label">Kepentingan</label>
           <div class="col-sm-8">
             <input type="text" class="form-control" name="kepentingan" value="<?= $data['kepentingan'] ?>">
+          </div>
+        
+        <div class="form-group row">
+          <label class="col-sm-3 col-form-label">Gambar foto</label>
+          <div class="col-sm-8">
+            <img src="assets/upload_gambar/<?= $data['gambar']; ?> " alt="">
+            <input type="file" class="form-control" id="gambar" name="gambar">
           </div>
         </div>
 
